@@ -2,6 +2,8 @@
 Computer Science undergrad at NTU Singapore, interested in AI/ML and algorithms.
 Currently learning: machine learning (Andrew Ng's ML Specialization), C++ for competitive programming.
 Programming language: python, C, Java, C++
+
+- [poker-ai](https://github.com/darius257/poker-ai): a poker AI that teaches itself to play and bluff, checked against known solutions
 <!--
 **darius257/darius257** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
